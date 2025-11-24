@@ -1,0 +1,3 @@
+# Arry2vcf requires：pandas
+# datetime 和 argparse 属于 Python 标准库，无需列在 requirements.txt
+pandas>=1.5
